@@ -113,7 +113,7 @@
             // 
             btnLogin.BackColor = Color.FromArgb(249, 172, 102);
             btnLogin.FlatStyle = FlatStyle.Flat;
-            btnLogin.Location = new Point(112, 151);
+            btnLogin.Location = new Point(112, 150);
             btnLogin.Name = "btnLogin";
             btnLogin.Size = new Size(137, 32);
             btnLogin.TabIndex = 0;
