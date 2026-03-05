@@ -31,7 +31,9 @@
             panel1 = new Panel();
             lblUserName = new Label();
             btnLogout = new Button();
+            dataGridView1 = new DataGridView();
             panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -68,12 +70,23 @@
             btnLogout.UseVisualStyleBackColor = false;
             btnLogout.Click += BtnLogout_Click;
             // 
+            // dataGridView1
+            // 
+            dataGridView1.BackgroundColor = Color.White;
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.Dock = DockStyle.Fill;
+            dataGridView1.Location = new Point(5, 49);
+            dataGridView1.Name = "dataGridView1";
+            dataGridView1.Size = new Size(974, 607);
+            dataGridView1.TabIndex = 1;
+            // 
             // FormDrives
             // 
             AutoScaleDimensions = new SizeF(9F, 19F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(984, 661);
+            Controls.Add(dataGridView1);
             Controls.Add(panel1);
             Font = new Font("Times New Roman", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
             Margin = new Padding(4);
@@ -83,6 +96,7 @@
             Text = "Поездки";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
         }
 
@@ -91,5 +105,6 @@
         private Panel panel1;
         private Label lblUserName;
         private Button btnLogout;
+        private DataGridView dataGridView1;
     }
 }
